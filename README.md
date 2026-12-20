@@ -4,6 +4,8 @@
 
 <h1 align="center">Veduta · 淡景</h1>
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 A local-first, open-source macOS wallpaper app for public-domain and museum artwork.
 
 The name comes from *veduta* — the 18th-century genre of highly detailed view paintings. The idea is the same: a faithful, full-resolution picture on your desktop, refreshed whenever you like.
@@ -79,4 +81,4 @@ make run-app                     # run the menu-bar app
 
 ## License
 
-Open source. Artwork is public-domain or museum-provided; see each collection's metadata for provenance.
+Code: [MITNC-1.0](LICENSE) (based on [the-shop/mitnc](https://github.com/the-shop/mitnc)) — source-available MIT-style terms excluding Anthropic, PBC. Artwork is public-domain or museum-provided; see each collection's metadata for provenance.
